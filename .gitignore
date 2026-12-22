@@ -1,0 +1,29 @@
+
+# Python environment
+__pycache__/
+*.pyc
+venv/
+.venv/
+visitwithus-venv/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+
+# Customer datasets
+tourism.csv
+data/
+
+# Generated artifacts
+models/
+reports/
+mlruns/
+mlartifacts/
+*.db
+*.log
+
+# Notebook outputs
+*.ipynb
+.ipynb_checkpoints/
