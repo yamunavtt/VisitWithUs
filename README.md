@@ -30,8 +30,7 @@ Tourism Package using an automated machine learning solution.
 
 ## Data Privacy
 
-The original customer dataset and generated customer-level
-data are not included in this repository.
+The approved source dataset tourism.csv is included for reproducible model training. Generated datasets, credentials and local artifacts are excluded.
 
 ## Run locally
 
