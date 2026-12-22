@@ -13,7 +13,6 @@ visitwithus-venv/
 *.pem
 
 # Customer datasets
-tourism.csv
 data/
 
 # Generated artifacts
