@@ -1,0 +1,119 @@
+{
+    "numeric": {
+        "Age": {
+            "min": 18.0,
+            "max": 61.0,
+            "default": 36.0
+        },
+        "DurationOfPitch": {
+            "min": 5.0,
+            "max": 127.0,
+            "default": 14.0
+        },
+        "MonthlyIncome": {
+            "min": 1000.0,
+            "max": 98678.0,
+            "default": 22403.0
+        }
+    },
+    "options": {
+        "NumberOfPersonVisiting": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ],
+        "NumberOfFollowups": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+        ],
+        "NumberOfTrips": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            20.0,
+            21.0
+        ],
+        "NumberOfChildrenVisiting": [
+            0.0,
+            1.0,
+            2.0,
+            3.0
+        ],
+        "CityTier": [
+            1,
+            2,
+            3
+        ],
+        "PreferredPropertyStar": [
+            3.0,
+            4.0,
+            5.0
+        ],
+        "PitchSatisfactionScore": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ],
+        "Passport": [
+            0,
+            1
+        ],
+        "OwnCar": [
+            0,
+            1
+        ],
+        "TypeofContact": [
+            "Company Invited",
+            "Self Enquiry"
+        ],
+        "Occupation": [
+            "Free Lancer",
+            "Large Business",
+            "Salaried",
+            "Small Business"
+        ],
+        "Gender": [
+            "Female",
+            "Male"
+        ],
+        "ProductPitched": [
+            "Basic",
+            "Deluxe",
+            "King",
+            "Standard",
+            "Super Deluxe"
+        ],
+        "MaritalStatus": [
+            "Divorced",
+            "Married",
+            "Single"
+        ],
+        "Designation": [
+            "AVP",
+            "Executive",
+            "Manager",
+            "Senior Manager",
+            "VP"
+        ]
+    },
+    "designation_product_map": {
+        "AVP": "Super Deluxe",
+        "Executive": "Basic",
+        "Manager": "Deluxe",
+        "Senior Manager": "Standard",
+        "VP": "King"
+    }
+}
